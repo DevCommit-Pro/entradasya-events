@@ -35,9 +35,8 @@ struct Seeds {
     pending_reservations: Vec<SeedReservation>,
 }
 pub fn demo(now: DateTime<Utc>) -> std::result::Result<Store, String> {
-    let seeds: Seeds =
-        serde_json::from_str(include_str!("../contracts/events-demo-seeds.json"))
-            .map_err(|_| "Semillas no válidas.")?;
+    let seeds: Seeds = serde_json::from_str(include_str!("../contracts/events-demo-seeds.json"))
+        .map_err(|_| "Semillas no válidas.")?;
     let day = (now - Duration::hours(4)).date_naive();
     let mut store = Store::default();
     for item in seeds.events {
