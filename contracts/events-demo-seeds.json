@@ -1,0 +1,339 @@
+{
+  "events": [
+    {
+      "id": "e-jazz-patio",
+      "organizerId": "u-org-1",
+      "name": "Jazz en el patio: Cuarteto Illampu",
+      "description": "Evento de demostración local.",
+      "category": "concert",
+      "daysFromToday": 0,
+      "hourBolivia": 20,
+      "minute": 0,
+      "venue": "Casa de la Cultura, patio central",
+      "city": "La Paz",
+      "imageUrl": null,
+      "status": "published",
+      "featured": false,
+      "sectors": [
+        {
+          "id": "s-jazz-patio-gen",
+          "name": "General",
+          "price": 85,
+          "capacity": 20
+        }
+      ]
+    },
+    {
+      "id": "e-foro-emprende",
+      "organizerId": "u-org-2",
+      "name": "Foro de emprendimiento: de la idea a la primera venta",
+      "description": "Evento de demostración local.",
+      "category": "talk",
+      "daysFromToday": 3,
+      "hourBolivia": 9,
+      "minute": 0,
+      "venue": "Centro de Convenciones",
+      "city": "Santa Cruz",
+      "imageUrl": null,
+      "status": "published",
+      "featured": false,
+      "sectors": [
+        {
+          "id": "s-foro-emprende-gen",
+          "name": "General",
+          "price": 85,
+          "capacity": 20
+        }
+      ]
+    },
+    {
+      "id": "e-clasico-illimani",
+      "organizerId": "u-org-1",
+      "name": "Clásico paceño: Illimani FC vs. Deportivo Andino",
+      "description": "Evento de demostración local.",
+      "category": "sports",
+      "daysFromToday": 5,
+      "hourBolivia": 16,
+      "minute": 0,
+      "venue": "Estadio Hernando Siles",
+      "city": "La Paz",
+      "imageUrl": null,
+      "status": "published",
+      "featured": false,
+      "sectors": [
+        {
+          "id": "s-ci-butaca",
+          "name": "Butaca",
+          "price": 250,
+          "capacity": 100
+        }
+      ]
+    },
+    {
+      "id": "e-risas-altura",
+      "organizerId": "u-org-1",
+      "name": "Stand-up: risas en la altura",
+      "description": "Evento de demostración local.",
+      "category": "theater",
+      "daysFromToday": 6,
+      "hourBolivia": 21,
+      "minute": 0,
+      "venue": "Teatro Municipal",
+      "city": "Cochabamba",
+      "imageUrl": null,
+      "status": "cancelled",
+      "featured": false,
+      "sectors": [
+        {
+          "id": "s-risas-altura-gen",
+          "name": "General",
+          "price": 85,
+          "capacity": 20
+        }
+      ]
+    },
+    {
+      "id": "e-arq-nube",
+      "organizerId": "u-org-1",
+      "name": "Arquitectura de software en la nube: casos reales",
+      "description": "Evento de demostración local.",
+      "category": "talk",
+      "daysFromToday": 8,
+      "hourBolivia": 19,
+      "minute": 0,
+      "venue": "Auditorio Central",
+      "city": "Cochabamba",
+      "imageUrl": null,
+      "status": "published",
+      "featured": false,
+      "sectors": [
+        {
+          "id": "s-arq-nube-gen",
+          "name": "General",
+          "price": 85,
+          "capacity": 20
+        }
+      ]
+    },
+    {
+      "id": "e-final-voley",
+      "organizerId": "u-org-2",
+      "name": "Final de la Liga de Vóley: Santa Cruz vs. Cochabamba",
+      "description": "Evento de demostración local.",
+      "category": "sports",
+      "daysFromToday": 9,
+      "hourBolivia": 18,
+      "minute": 0,
+      "venue": "Coliseo Municipal",
+      "city": "Cochabamba",
+      "imageUrl": null,
+      "status": "published",
+      "featured": false,
+      "sectors": [
+        {
+          "id": "s-fv-gen",
+          "name": "General",
+          "price": 50,
+          "capacity": 6
+        }
+      ]
+    },
+    {
+      "id": "e-tormenta-andina",
+      "organizerId": "u-org-1",
+      "name": "Tormenta Andina en vivo",
+      "description": "Evento de demostración local.",
+      "category": "concert",
+      "daysFromToday": 12,
+      "hourBolivia": 20,
+      "minute": 30,
+      "venue": "Teatro al Aire Libre Jaime Laredo",
+      "city": "La Paz",
+      "imageUrl": null,
+      "status": "published",
+      "featured": true,
+      "sectors": [
+        {
+          "id": "s-ta-gen",
+          "name": "General",
+          "price": 150,
+          "capacity": 2500
+        },
+        {
+          "id": "s-ta-pref",
+          "name": "Preferencia",
+          "price": 260,
+          "capacity": 1000
+        },
+        {
+          "id": "s-ta-vip",
+          "name": "VIP",
+          "price": 480,
+          "capacity": 250
+        }
+      ]
+    },
+    {
+      "id": "e-caporales-sur",
+      "organizerId": "u-org-1",
+      "name": "Noche de cumbia: Los Caporales del Sur",
+      "description": "Evento de demostración local.",
+      "category": "concert",
+      "daysFromToday": 15,
+      "hourBolivia": 22,
+      "minute": 0,
+      "venue": "Escenario Central",
+      "city": "Santa Cruz",
+      "imageUrl": null,
+      "status": "published",
+      "featured": false,
+      "sectors": [
+        {
+          "id": "s-caporales-sur-gen",
+          "name": "General",
+          "price": 85,
+          "capacity": 20
+        }
+      ]
+    },
+    {
+      "id": "e-expo-emprende",
+      "organizerId": "u-org-1",
+      "name": "Expo Feria Santa Cruz: día del emprendedor",
+      "description": "Evento de demostración local.",
+      "category": "fair",
+      "daysFromToday": 20,
+      "hourBolivia": 10,
+      "minute": 0,
+      "venue": "Campo Ferial",
+      "city": "Santa Cruz",
+      "imageUrl": null,
+      "status": "published",
+      "featured": false,
+      "sectors": [
+        {
+          "id": "s-expo-emprende-gen",
+          "name": "General",
+          "price": 85,
+          "capacity": 20
+        }
+      ]
+    },
+    {
+      "id": "e-casa-espiritus",
+      "organizerId": "u-org-2",
+      "name": "La casa de los espíritus",
+      "description": "Evento de demostración local.",
+      "category": "theater",
+      "daysFromToday": 25,
+      "hourBolivia": 20,
+      "minute": 0,
+      "venue": "Teatro Municipal",
+      "city": "Sucre",
+      "imageUrl": null,
+      "status": "published",
+      "featured": false,
+      "sectors": [
+        {
+          "id": "s-casa-espiritus-gen",
+          "name": "General",
+          "price": 85,
+          "capacity": 20
+        }
+      ]
+    },
+    {
+      "id": "e-sinfonica-cine",
+      "organizerId": "u-org-1",
+      "name": "Sinfónica Juvenil: bandas sonoras del cine",
+      "description": "Evento de demostración local.",
+      "category": "concert",
+      "daysFromToday": 30,
+      "hourBolivia": 19,
+      "minute": 30,
+      "venue": "Teatro Municipal",
+      "city": "La Paz",
+      "imageUrl": null,
+      "status": "published",
+      "featured": false,
+      "sectors": [
+        {
+          "id": "s-sinfonica-cine-gen",
+          "name": "General",
+          "price": 85,
+          "capacity": 20
+        }
+      ]
+    },
+    {
+      "id": "e-feria-libro",
+      "organizerId": "u-org-1",
+      "name": "Feria Internacional del Libro",
+      "description": "Evento de demostración local.",
+      "category": "fair",
+      "daysFromToday": 40,
+      "hourBolivia": 10,
+      "minute": 0,
+      "venue": "Campo Ferial",
+      "city": "La Paz",
+      "imageUrl": null,
+      "status": "published",
+      "featured": false,
+      "sectors": [
+        {
+          "id": "s-feria-libro-gen",
+          "name": "General",
+          "price": 85,
+          "capacity": 20
+        }
+      ]
+    },
+    {
+      "id": "e-altiplano-rock",
+      "organizerId": "u-org-1",
+      "name": "Festival Altiplano Rock",
+      "description": "Evento de demostración local.",
+      "category": "concert",
+      "daysFromToday": 60,
+      "hourBolivia": 14,
+      "minute": 0,
+      "venue": "Estadio Hernando Siles, explanada",
+      "city": "La Paz",
+      "imageUrl": null,
+      "status": "draft",
+      "featured": false,
+      "sectors": [
+        {
+          "id": "s-altiplano-rock-gen",
+          "name": "General",
+          "price": 85,
+          "capacity": 20
+        }
+      ]
+    },
+    {
+      "id": "e-anio-nuevo",
+      "organizerId": "u-org-2",
+      "name": "Concierto de temporada: Orquesta de Cámara",
+      "description": "Evento de demostración local.",
+      "category": "concert",
+      "daysFromToday": -21,
+      "hourBolivia": 19,
+      "minute": 30,
+      "venue": "Teatro Municipal",
+      "city": "La Paz",
+      "imageUrl": null,
+      "status": "published",
+      "featured": false,
+      "sectors": [
+        {
+          "id": "s-anio-nuevo-gen",
+          "name": "General",
+          "price": 85,
+          "capacity": 20
+        }
+      ]
+    }
+  ],
+  "pendingReservations": []
+}
