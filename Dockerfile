@@ -1,25 +1,17 @@
-FROM rust:1.100.0-slim-bookworm AS build
-
+FROM rust:1-alpine AS builder
+RUN apk add --no-cache musl-dev
 WORKDIR /src
-
 COPY Cargo.toml ./
 COPY src ./src
 COPY contracts ./contracts
+RUN HOST_TARGET="$(rustc -vV | sed -n 's/host: //p')" \
+    && RUSTFLAGS="-C target-feature=+crt-static -C strip=symbols" \
+       cargo build --release --target "${HOST_TARGET}" \
+    && mkdir -p /out \
+    && cp "target/${HOST_TARGET}/release/events" /out/events
 
-RUN cargo build --release
-
-FROM debian:bookworm-slim AS runtime
-
-RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates \
-    && rm -rf /var/lib/apt/lists/* \
-    && useradd --system --uid 10001 app
-
-WORKDIR /app
-
-COPY --from=build /src/target/release/events /app/events
-
-USER app
-
+FROM gcr.io/distroless/static-debian12:nonroot AS prod
+COPY --from=builder --chown=nonroot:nonroot /out/events /events
+USER nonroot
 EXPOSE 4002
-
-ENTRYPOINT ["/app/events"]
+ENTRYPOINT ["/events"]
